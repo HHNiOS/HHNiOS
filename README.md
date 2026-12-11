@@ -73,12 +73,12 @@ languages: [Vietnamese, English]
 ### `>_` Activity & Stats / Hoạt động & Thống kê
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=HHNiOS&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1" alt="GitHub Stats" />
-  <img height="175" src="https://streak-stats.demolab.com?user=HHNiOS&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F472B6&currStreakLabel=38BDF8&sideNums=CBD5E1&currStreakNum=F8FAFC" alt="GitHub Streak" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=HHNiOS&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-streak-stats.herokuapp.com?user=HHNiOS&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F472B6&currStreakLabel=38BDF8&sideNums=CBD5E1&currStreakNum=F8FAFC" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HHNiOS&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=HHNiOS&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
 </div>
 
 <br/>
